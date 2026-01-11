@@ -1,0 +1,2 @@
+class.notif=org.example.notif.EmailNotificationService
+class.livraison=org.example.livraison.LivraisonServiceImpl
